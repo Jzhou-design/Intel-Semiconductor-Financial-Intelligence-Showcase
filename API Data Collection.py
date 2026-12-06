@@ -8,7 +8,7 @@ Ciks= {
     "nvidia": "0000002488"
 }
 
-base_dir=Path("data/raw")
+base_dir=Path("raw_data")
 start_yr=2021
 
 HEADERS = {
