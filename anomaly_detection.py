@@ -1080,7 +1080,7 @@ def main():
             run_id,
         )
 
-        print("\nScript 06 completed successfully.")
+        print("\nScript completed successfully.")
 
     except Exception as error:
 
